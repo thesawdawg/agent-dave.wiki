@@ -1,0 +1,15 @@
+**Beyond the Prompt**
+
+- [Home](https://github.com/thesawdawg/agent-dave/wiki)
+- [Quickstart](https://github.com/thesawdawg/agent-dave/wiki#quickstart)
+- [What Setup Changes](https://github.com/thesawdawg/agent-dave/wiki/What-Setup-Changes)
+- [Activities](https://github.com/thesawdawg/agent-dave/wiki/Activities)
+- [Troubleshooting](https://github.com/thesawdawg/agent-dave/wiki/Troubleshooting)
+- [Checkpoints](https://github.com/thesawdawg/agent-dave/wiki/Checkpoints)
+- [Build Your Own](https://github.com/thesawdawg/agent-dave/wiki/Build-Your-Own)
+- [Skill Designer](https://github.com/thesawdawg/agent-dave/wiki/Skill-Designer)
+- [Examples](https://github.com/thesawdawg/agent-dave/wiki/Examples)
+- [Practice Kits](https://github.com/thesawdawg/agent-dave/wiki/Practice-Kits)
+- [Pi CLI Reference](https://github.com/thesawdawg/agent-dave/wiki/Pi-CLI-Reference)
+- [Resources](https://github.com/thesawdawg/agent-dave/wiki/Resources)
+- [Source repository](https://github.com/thesawdawg/agent-dave)
