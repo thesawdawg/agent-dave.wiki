@@ -13,6 +13,17 @@ The rules live in `.pi/guard.jsonc`, a short file you edit in VS Code. A change 
 
 When the guard asks, you can answer **Yes, once**, **Yes, for the rest of this session**, **No**, or save your answer as a rule with **Always allow** or **Always block**.
 
+## Classroom mode
+
+A teacher can add a **classroom file** on top of your own rules: base rules for every lesson, plus lessons you switch between. Turn it on in `.pi/guard.jsonc` with `"classroom": "<path to the file>"`. The repo has a sample in [examples/classroom/](https://github.com/thesawdawg/agent-dave/tree/main/examples/classroom).
+
+- **Both decide, the stricter wins.** Your rules and the teacher's each decide every call: allow < ask < never. You can make a lesson stricter, not looser. The `just-do-it` dial skips only your own questions, and **Always allow** isn't offered when the teacher's file is asking.
+- **Lessons.** `/guard lesson` lists them and `/guard lesson <name>` switches, for this session. A lesson can narrow DAVE to a few tools, such as only reading in week 1; the others are hidden until you switch back with `/guard lesson none`.
+- **Notes.** When a teacher's rule asks or blocks, you see the teacher's note, such as *Ask me before adding packages*.
+- **A broken file** (missing, or with a mistake) makes the guard ask before every change until it's fixed.
+
+It guides good-faith students; it isn't a lock. The audit trail records which classroom file and version were in force, and every lesson switch.
+
 ## The audit trail
 
 Every session gets an audit file, so you can see exactly what DAVE did. It's on whether or not the guard is on.
@@ -34,8 +45,9 @@ To hand in a record (for example, when a teacher asks), run `/guard audit export
 | In pi | What it does |
 | --- | --- |
 | `/guard` | Lists the rules as the guard understands them, and where the audit file is |
-| `/guard test rm notes.md` | Shows which rule decides a command |
+| `/guard test rm notes.md` | Shows which rule decides a command (and, with a classroom file, both layers' verdicts) |
 | `/guard test-file .env` | Shows which rule decides writing a file |
+| `/guard lesson` · `/guard lesson <name>` · `/guard lesson none` | Lists the classroom file's lessons, or switches (for this session) |
 | `/guard off` · `/guard on` | Pauses or resumes the rules for this session (the last look and the audit keep running) |
 | `/guard audit` | Shows this session's audit file and its totals |
 | `/guard audit export` | Writes a readable copy of the audit to hand in |

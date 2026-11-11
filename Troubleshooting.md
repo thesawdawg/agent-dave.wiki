@@ -46,6 +46,8 @@ Quick fixes for the things that most often go wrong in the workshop. If none of 
 | pi says *guard · STOP. This could …* after you said yes | That's the last look: the command is on the guard's short list of catastrophic commands. Read what it would do. To run it anyway, choose *I understand the risk* and type `RUN`. |
 | pi says *guard: this session's tool calls are recorded in …* | That's the audit trail. The file stays on your computer and is deleted after 14 days. See [Safety Guard](Safety-Guard#the-audit-trail). |
 | The guard says *couldn't write the audit file* | The guard still works; this session just isn't recorded. Usually the disk is full or `~/.pi/agent/sessions/` isn't writable. |
+| DAVE says *Tool bash not found* (or another tool) | The classroom lesson you picked hides that tool. `/guard lesson` shows the lesson's tools; `/guard lesson none` brings them back. |
+| pi warns *classroom file … not found* or *has a mistake* | Check the `"classroom"` path in `.pi/guard.jsonc` (it's relative to the DAVE folder). Until it's fixed, the guard asks before every change. |
 | A rule you added doesn't seem to work | In pi, run `/guard test <the command>` to see which rule decides it. An earlier rule may match first: move yours above it. |
 | pi shows an error after you edit an extension | Undo in VS Code (Ctrl + Z) and save, then `/reload`. Or copy the file from `checkpoints/`. |
 
