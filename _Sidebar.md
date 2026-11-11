@@ -4,6 +4,7 @@
 - [Quickstart](https://github.com/thesawdawg/agent-dave/wiki#quickstart)
 - [What Setup Changes](https://github.com/thesawdawg/agent-dave/wiki/What-Setup-Changes)
 - [Activities](https://github.com/thesawdawg/agent-dave/wiki/Activities)
+- [Safety Guard](https://github.com/thesawdawg/agent-dave/wiki/Safety-Guard)
 - [Troubleshooting](https://github.com/thesawdawg/agent-dave/wiki/Troubleshooting)
 - [Checkpoints](https://github.com/thesawdawg/agent-dave/wiki/Checkpoints)
 - [Build Your Own](https://github.com/thesawdawg/agent-dave/wiki/Build-Your-Own)

@@ -92,7 +92,7 @@ Rebuild him in the same order as the workshop, one part at a time:
 | Instruction manuals | Write a skill for a task you repeat. [skill-designer.md](https://github.com/thesawdawg/agent-dave/wiki/Skill-Designer) walks you through it in about 20 minutes | `.pi/skills/<name>/SKILL.md` |
 | Drone | Connect the MCP servers you need, and remove the ones you don't | `.pi/mcp.json` |
 | Upgrade module | Ask DAVE to write an extension, then `/reload` | `.pi/extensions/*.ts` |
-| Safety interlock | Set how much he does without asking, and add your own rules | `.pi/guard.jsonc` |
+| Safety interlock | Set how much he does without asking, add your own rules, and see what he did ([Safety Guard](Safety-Guard)) | `.pi/guard.jsonc` |
 | Fleet antenna | Add worker DAVEs for jobs that split into parts (`pi install npm:pi-subagents`) | `.pi/agents/*.md` |
 
 More to practice on:
